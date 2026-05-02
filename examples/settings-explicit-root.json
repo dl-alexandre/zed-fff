@@ -1,0 +1,10 @@
+{
+  "context_servers": {
+    "fff": {
+      "settings": {
+        "fff_binary_path": "fff-mcp",
+        "base_path": "/absolute/path/to/project"
+      }
+    }
+  }
+}

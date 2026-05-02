@@ -1,0 +1,9 @@
+{
+  "context_servers": {
+    "fff": {
+      "settings": {
+        "fff_binary_path": "/home/alexandre/.local/bin/fff-mcp"
+      }
+    }
+  }
+}
